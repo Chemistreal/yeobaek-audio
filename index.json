@@ -1,8 +1,21 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1795867251983,
+ "updated": 1795874887984,
  "items": [
+  {
+   "id": "b-255c77c544d9-hq",
+   "title": "패션 코디네이션 100강 완결판",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-255c77c544d9-hq/book.json",
+   "bytes": 574787808,
+   "duration": 95797.92,
+   "chars": 895599,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1795874884548,
+   "source": "iphone"
+  },
   {
    "id": "b-825451eec61a-hq",
    "title": "패션복습 파트1",
