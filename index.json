@@ -1,7 +1,7 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1795954058826,
+ "updated": 1795956531607,
  "items": [
   {
    "id": "b-f331810ac00f-fix",
@@ -32,16 +32,6 @@
    "manifest": "books/b-adc14073d32a-fix/fix.json",
    "changed": 535,
    "bytes": 112772448
-  },
-  {
-   "id": "b-4a3f854602d5-fix",
-   "kind": "fix",
-   "title": "패션 기초 사전 6편",
-   "source": "iphone",
-   "published": 1795952048525,
-   "manifest": "books/b-4a3f854602d5-fix/fix.json",
-   "changed": 0,
-   "bytes": 0
   },
   {
    "id": "b-825451eec61a-hq",
