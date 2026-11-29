@@ -1,7 +1,7 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1795952321403,
+ "updated": 1795952617729,
  "items": [
   {
    "id": "b-14ed631562d7-fix",
@@ -42,16 +42,6 @@
    "manifest": "books/b-6aae1583e8dc-fix/fix.json",
    "changed": 67,
    "bytes": 4953744
-  },
-  {
-   "id": "b-b9c17a6ca227-fix",
-   "kind": "fix",
-   "title": "설명회학",
-   "source": "iphone",
-   "published": 1795951987150,
-   "manifest": "books/b-b9c17a6ca227-fix/fix.json",
-   "changed": 1023,
-   "bytes": 266029920
   },
   {
    "id": "b-825451eec61a-hq",
