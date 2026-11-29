@@ -1,7 +1,7 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1795952753385,
+ "updated": 1795952830513,
  "items": [
   {
    "id": "b-adc14073d32a-fix",
@@ -22,16 +22,6 @@
    "manifest": "books/b-14ed631562d7-fix/fix.json",
    "changed": 790,
    "bytes": 64264464
-  },
-  {
-   "id": "b-aa4854c717e3-fix",
-   "kind": "fix",
-   "title": "인스펙터(음식)",
-   "source": "iphone",
-   "published": 1795952165881,
-   "manifest": "books/b-aa4854c717e3-fix/fix.json",
-   "changed": 378,
-   "bytes": 16752384
   },
   {
    "id": "b-4a3f854602d5-fix",
