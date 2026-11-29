@@ -1,8 +1,18 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1795953147862,
+ "updated": 1795954058826,
  "items": [
+  {
+   "id": "b-f331810ac00f-fix",
+   "kind": "fix",
+   "title": "미니멀리즘",
+   "source": "iphone",
+   "published": 1795954053555,
+   "manifest": "books/b-f331810ac00f-fix/fix.json",
+   "changed": 1221,
+   "bytes": 163459728
+  },
   {
    "id": "b-1f0e8cc84cf7-fix",
    "kind": "fix",
