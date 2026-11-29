@@ -1,7 +1,7 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1795952617729,
+ "updated": 1795952700268,
  "items": [
   {
    "id": "b-14ed631562d7-fix",
@@ -32,16 +32,6 @@
    "manifest": "books/b-4a3f854602d5-fix/fix.json",
    "changed": 0,
    "bytes": 0
-  },
-  {
-   "id": "b-6aae1583e8dc-fix",
-   "kind": "fix",
-   "title": "MBTI",
-   "source": "iphone",
-   "published": 1795952044662,
-   "manifest": "books/b-6aae1583e8dc-fix/fix.json",
-   "changed": 67,
-   "bytes": 4953744
   },
   {
    "id": "b-825451eec61a-hq",
