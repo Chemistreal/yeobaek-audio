@@ -1,7 +1,7 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1795952048791,
+ "updated": 1795952115648,
  "items": [
   {
    "id": "b-4a3f854602d5-fix",
@@ -32,16 +32,6 @@
    "manifest": "books/b-b9c17a6ca227-fix/fix.json",
    "changed": 1023,
    "bytes": 266029920
-  },
-  {
-   "id": "b-1456da974ac5-fix",
-   "kind": "fix",
-   "title": "통찰력",
-   "source": "iphone",
-   "published": 1795951368761,
-   "manifest": "books/b-1456da974ac5-fix/fix.json",
-   "changed": 1606,
-   "bytes": 178975296
   },
   {
    "id": "b-825451eec61a-hq",
