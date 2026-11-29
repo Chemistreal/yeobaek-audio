@@ -1,7 +1,7 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1795952975095,
+ "updated": 1795953147862,
  "items": [
   {
    "id": "b-1f0e8cc84cf7-fix",
@@ -22,16 +22,6 @@
    "manifest": "books/b-adc14073d32a-fix/fix.json",
    "changed": 535,
    "bytes": 112772448
-  },
-  {
-   "id": "b-14ed631562d7-fix",
-   "kind": "fix",
-   "title": "아재2",
-   "source": "iphone",
-   "published": 1795952321070,
-   "manifest": "books/b-14ed631562d7-fix/fix.json",
-   "changed": 790,
-   "bytes": 64264464
   },
   {
    "id": "b-4a3f854602d5-fix",
