@@ -1,8 +1,18 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1795950628587,
+ "updated": 1795950984658,
  "items": [
+  {
+   "id": "b-8cfed5f300bf-fix",
+   "kind": "fix",
+   "title": "삼성전기",
+   "source": "iphone",
+   "published": 1795950982695,
+   "manifest": "books/b-8cfed5f300bf-fix/fix.json",
+   "changed": 107,
+   "bytes": 9082800
+  },
   {
    "id": "b-825451eec61a-hq",
    "title": "패션복습 파트1",
