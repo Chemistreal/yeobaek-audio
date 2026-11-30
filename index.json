@@ -1,7 +1,7 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1796020583835,
+ "updated": 1796020732605,
  "items": [
   {
    "id": "b-f331810ac00f-fix",
@@ -12,16 +12,6 @@
    "manifest": "books/b-f331810ac00f-fix/fix.json",
    "changed": 1221,
    "bytes": 163459728
-  },
-  {
-   "id": "b-adc14073d32a-fix",
-   "kind": "fix",
-   "title": "양자역학",
-   "source": "iphone",
-   "published": 1795952748763,
-   "manifest": "books/b-adc14073d32a-fix/fix.json",
-   "changed": 535,
-   "bytes": 112772448
   },
   {
    "id": "b-825451eec61a-hq",
