@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-06fadbea2e8e",
+   "title": "주식 (1-2)",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-06fadbea2e8e/book.json",
+   "bytes": 299994192,
+   "duration": 49998.984,
+   "chars": 494201,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1796048726213,
+   "source": "iphone",
+   "commit": "50def68850a9e89afefbee6049c2d88cd144f83a",
+   "removed": 1796058383498
+  },
+  {
    "id": "b-f331810ac00f",
    "title": "미니멀리즘",
    "description": "현수 목소리 · 1.5배속",
@@ -652,5 +667,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1796058354068
+ "updated": 1796058383498
 }
