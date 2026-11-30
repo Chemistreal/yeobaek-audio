@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-6aae1583e8dc",
+   "title": "MBTI",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-6aae1583e8dc/book.json",
+   "bytes": 59012064,
+   "duration": 9835.296,
+   "chars": 86408,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1796034311524,
+   "source": "iphone",
+   "commit": "fae0f582f3b6d339d317c2ba12369a2eb9dae037",
+   "removed": 1796043784390
+  },
+  {
    "id": "b-8cfed5f300bf",
    "title": "삼성전기",
    "description": "현수 목소리 · 1.5배속",
@@ -562,5 +577,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1796043773113
+ "updated": 1796043784390
 }
