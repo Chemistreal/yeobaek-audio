@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-f331810ac00f",
+   "title": "미니멀리즘",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-f331810ac00f/book.json",
+   "bytes": 264306816,
+   "duration": 44051.088,
+   "chars": 432451,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1796045378755,
+   "source": "iphone",
+   "commit": "7c35dbcb6fa6e0ee0a0e8afb70cf8ea09989eeab",
+   "removed": 1796058354067
+  },
+  {
    "id": "b-1f0e8cc84cf7",
    "title": "아재",
    "description": "현수 목소리 · 1.5배속",
@@ -637,5 +652,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1796043840598
+ "updated": 1796058354068
 }
