@@ -1,8 +1,21 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1796033890610,
+ "updated": 1796034208078,
  "items": [
+  {
+   "id": "b-8cfed5f300bf",
+   "title": "삼성전기",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-8cfed5f300bf/book.json",
+   "bytes": 28417824,
+   "duration": 4736.256,
+   "chars": 40993,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1796034206918,
+   "source": "iphone"
+  },
   {
    "id": "b-4a3f854602d5",
    "title": "패션 기초 사전 6편",
