@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-14ed631562d7",
+   "title": "아재2",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-14ed631562d7/book.json",
+   "bytes": 151926768,
+   "duration": 25321.08,
+   "chars": 237191,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1796034672831,
+   "source": "iphone",
+   "commit": "5ad6469fde1efc906eeface6447d3a6a7657099a",
+   "removed": 1796043805881
+  },
+  {
    "id": "b-aa4854c717e3",
    "title": "인스펙터(음식)",
    "description": "현수 목소리 · 1.5배속",
@@ -592,5 +607,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1796043791429
+ "updated": 1796043805881
 }
