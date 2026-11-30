@@ -1,7 +1,7 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1795956531607,
+ "updated": 1796020583835,
  "items": [
   {
    "id": "b-f331810ac00f-fix",
@@ -12,16 +12,6 @@
    "manifest": "books/b-f331810ac00f-fix/fix.json",
    "changed": 1221,
    "bytes": 163459728
-  },
-  {
-   "id": "b-1f0e8cc84cf7-fix",
-   "kind": "fix",
-   "title": "아재",
-   "source": "iphone",
-   "published": 1795952968491,
-   "manifest": "books/b-1f0e8cc84cf7-fix/fix.json",
-   "changed": 859,
-   "bytes": 86424048
   },
   {
    "id": "b-adc14073d32a-fix",
