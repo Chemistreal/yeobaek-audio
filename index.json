@@ -1,7 +1,7 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1796043784390,
+ "updated": 1796043791429,
  "items": [
   {
    "id": "b-1f0e8cc84cf7",
@@ -40,19 +40,6 @@
    "speed": 1.5,
    "profile": "high",
    "published": 1796034672831,
-   "source": "iphone"
-  },
-  {
-   "id": "b-aa4854c717e3",
-   "title": "인스펙터(음식)",
-   "description": "현수 목소리 · 1.5배속",
-   "manifest": "books/b-aa4854c717e3/book.json",
-   "bytes": 77106240,
-   "duration": 12850.992,
-   "chars": 109054,
-   "speed": 1.5,
-   "profile": "high",
-   "published": 1796034453384,
    "source": "iphone"
   },
   {

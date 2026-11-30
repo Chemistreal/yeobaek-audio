@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-aa4854c717e3",
+   "title": "인스펙터(음식)",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-aa4854c717e3/book.json",
+   "bytes": 77106240,
+   "duration": 12850.992,
+   "chars": 109054,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1796034453384,
+   "source": "iphone",
+   "commit": "f06ae199ab58603c758d74943f36752dd1a37783",
+   "removed": 1796043791429
+  },
+  {
    "id": "b-6aae1583e8dc",
    "title": "MBTI",
    "description": "현수 목소리 · 1.5배속",
@@ -577,5 +592,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1796043784390
+ "updated": 1796043791429
 }
