@@ -1,8 +1,21 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1796043840598,
+ "updated": 1796045380863,
  "items": [
+  {
+   "id": "b-f331810ac00f",
+   "title": "미니멀리즘",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-f331810ac00f/book.json",
+   "bytes": 264306816,
+   "duration": 44051.088,
+   "chars": 432451,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1796045378755,
+   "source": "iphone"
+  },
   {
    "id": "b-4a3f854602d5",
    "title": "패션 기초 사전 6편",
