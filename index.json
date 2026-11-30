@@ -1,8 +1,21 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1796058383498,
+ "updated": 1796063286438,
  "items": [
+  {
+   "id": "b-ee077b86f0db",
+   "title": "주식 (2-2)",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-ee077b86f0db/book.json",
+   "bytes": 302235696,
+   "duration": 50372.568,
+   "chars": 494441,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1796063284444,
+   "source": "iphone"
+  },
   {
    "id": "b-4a3f854602d5",
    "title": "패션 기초 사전 6편",
