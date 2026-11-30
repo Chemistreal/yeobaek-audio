@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-1f0e8cc84cf7",
+   "title": "아재",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-1f0e8cc84cf7/book.json",
+   "bytes": 171365328,
+   "duration": 28560.84,
+   "chars": 272772,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1796035235630,
+   "source": "iphone",
+   "commit": "b1dba437494fabb13d6c98e94574b52b4e68cde5",
+   "removed": 1796043840598
+  },
+  {
    "id": "b-adc14073d32a",
    "title": "양자역학",
    "description": "현수 목소리 · 1.5배속",
@@ -622,5 +637,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1796043821957
+ "updated": 1796043840598
 }
