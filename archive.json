@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-ee39491e75f0",
+   "title": "옷을 대하는 사람- 의복 인스펙터 0강에서 80강 (1-3)",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-ee39491e75f0/book.json",
+   "bytes": 491358528,
+   "duration": 81893.04,
+   "chars": 809017,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1796107870435,
+   "source": "iphone",
+   "commit": "564ddc769f0fb38dcee4865cf6dd1948d3250705",
+   "removed": 1796108203275
+  },
+  {
    "id": "b-8bf0f6f5f724",
    "title": "옷을 대하는 사람- 의복 인스펙터 0강에서 80강 (2-3)",
    "description": "현수 목소리 · 1.5배속",
@@ -727,5 +742,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1796107481434
+ "updated": 1796108203275
 }
