@@ -1,8 +1,21 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1796111796835,
+ "updated": 1796112205351,
  "items": [
+  {
+   "id": "b-255c77c544d9",
+   "title": "패션 코디네이션 100강 완결판",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-255c77c544d9/book.json",
+   "bytes": 574875504,
+   "duration": 95812.536,
+   "chars": 895599,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1796112201705,
+   "source": "iphone"
+  },
   {
    "id": "b-4a3f854602d5",
    "title": "패션 기초 사전 6편",
