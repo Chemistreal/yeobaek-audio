@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-b9c17a6ca227",
+   "title": "설명회학",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-b9c17a6ca227/book.json",
+   "bytes": 398303136,
+   "duration": 66383.808,
+   "chars": 683426,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1796093470364,
+   "source": "iphone",
+   "commit": "689250a827adb44f2a9dd520d3c049482d621a4f",
+   "removed": 1796100522098
+  },
+  {
    "id": "b-1456da974ac5",
    "title": "통찰력",
    "description": "현수 목소리 · 1.5배속",
@@ -697,5 +712,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1796092415335
+ "updated": 1796100522098
 }
