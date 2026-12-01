@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-1456da974ac5",
+   "title": "통찰력",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-1456da974ac5/book.json",
+   "bytes": 344743776,
+   "duration": 57457.248,
+   "chars": 563693,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1796064064468,
+   "source": "iphone",
+   "commit": "a35acd8cf02ebfaa0787ee0c8e4c8482836f50f9",
+   "removed": 1796092415335
+  },
+  {
    "id": "b-ee077b86f0db",
    "title": "주식 (2-2)",
    "description": "현수 목소리 · 1.5배속",
@@ -682,5 +697,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1796092381750
+ "updated": 1796092415335
 }
