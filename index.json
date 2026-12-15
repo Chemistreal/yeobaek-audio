@@ -1,8 +1,21 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1797336878437,
+ "updated": 1797342250204,
  "items": [
+  {
+   "id": "b-948c1bd1763f",
+   "title": "주식 (1-2)",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-948c1bd1763f/book.json",
+   "bytes": 274054176,
+   "duration": 45675.648,
+   "chars": 463598,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797342247536,
+   "source": "iphone"
+  },
   {
    "id": "b-cf3a37ee228e",
    "title": "주식 (2-2)",
