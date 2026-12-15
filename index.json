@@ -1,21 +1,8 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1797328908452,
+ "updated": 1797329157368,
  "items": [
-  {
-   "id": "b-af4d169d5e6d",
-   "title": "통찰력 양성 · 시즌2 모듈12 게임의지배자 65-69심화",
-   "description": "현수 목소리 · 1.5배속",
-   "manifest": "books/b-af4d169d5e6d/book.json",
-   "bytes": 66613104,
-   "duration": 11102.136,
-   "chars": 113107,
-   "speed": 1.5,
-   "profile": "high",
-   "published": 1797328907915,
-   "source": "iphone"
-  },
   {
    "id": "b-4a3f854602d5",
    "title": "패션 기초 사전 6편",

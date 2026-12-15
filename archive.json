@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-af4d169d5e6d",
+   "title": "통찰력 양성 · 시즌2 모듈12 게임의지배자 65-69심화",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-af4d169d5e6d/book.json",
+   "bytes": 66613104,
+   "duration": 11102.136,
+   "chars": 113107,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797328907915,
+   "source": "iphone",
+   "commit": "0041ea44750e28fe6b8404a9bca2cbb84f724a9d",
+   "removed": 1797329157367
+  },
+  {
    "id": "b-255c77c544d9",
    "title": "패션 코디네이션 100강 완결판",
    "description": "현수 목소리 · 1.5배속",
@@ -772,5 +787,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1796114143418
+ "updated": 1797329157368
 }
