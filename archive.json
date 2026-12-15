@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-cf3a37ee228e",
+   "title": "주식 (2-2)",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-cf3a37ee228e/book.json",
+   "bytes": 274104864,
+   "duration": 45684.096,
+   "chars": 463339,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797336876395,
+   "source": "iphone",
+   "commit": "f30d7e082ec3bf8706c960891ed46ca47e83b689",
+   "removed": 1797347148472
+  },
+  {
    "id": "b-948c1bd1763f",
    "title": "주식 (1-2)",
    "description": "현수 목소리 · 1.5배속",
@@ -802,5 +817,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1797347123272
+ "updated": 1797347148472
 }
