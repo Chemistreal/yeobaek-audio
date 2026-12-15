@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-948c1bd1763f",
+   "title": "주식 (1-2)",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-948c1bd1763f/book.json",
+   "bytes": 274054176,
+   "duration": 45675.648,
+   "chars": 463598,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797342247536,
+   "source": "iphone",
+   "commit": "c6df00859a4b2fa92d15ad67e054fbd41cc7ba4a",
+   "removed": 1797347123272
+  },
+  {
    "id": "b-af4d169d5e6d",
    "title": "통찰력 양성 · 시즌2 모듈12 게임의지배자 65-69심화",
    "description": "현수 목소리 · 1.5배속",
@@ -787,5 +802,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1797329157368
+ "updated": 1797347123272
 }
