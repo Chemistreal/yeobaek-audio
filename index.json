@@ -1,8 +1,21 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1797349069051,
+ "updated": 1797349259512,
  "items": [
+  {
+   "id": "b-a507906d637c",
+   "title": "통찰력 모듈 14 마음의 통찰",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-a507906d637c/book.json",
+   "bytes": 2416032,
+   "duration": 402.624,
+   "chars": 3917,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797349259244,
+   "source": "iphone"
+  },
   {
    "id": "b-14662edc6c98",
    "title": "통찰력 모듈 16 자기의 재설계자",
