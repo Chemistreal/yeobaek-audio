@@ -1,1 +1,1 @@
-{"format":"yeobaek-build-status","version":1,"updated":1797349395345,"run":"49577738256","current":null,"queue":[{"id":"b-510ddcbec4ec","title":"통찰력 모듈 13-19","chars":412707,"wait":"queue"}]}
+{"format":"yeobaek-build-status","version":1,"updated":1797349396783,"run":"49577738256","current":{"id":"b-510ddcbec4ec","title":"통찰력 모듈 13-19","chars":412707,"stage":"start","done":0,"total":3391,"retries":0,"etaSec":null,"started":1797349396782},"queue":[]}
