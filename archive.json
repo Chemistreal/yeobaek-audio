@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-510ddcbec4ec",
+   "title": "통찰력 모듈 13-19",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-510ddcbec4ec/book.json",
+   "bytes": 243257760,
+   "duration": 40542.912,
+   "chars": 412707,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797355798862,
+   "source": "iphone",
+   "commit": "0c5a52f1d7362e8a6beeecf0ae4c4546b074c857",
+   "removed": 1797389528714
+  },
+  {
    "id": "b-cf3a37ee228e",
    "title": "주식 (2-2)",
    "description": "현수 목소리 · 1.5배속",
@@ -817,5 +832,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1797347148472
+ "updated": 1797389528714
 }
