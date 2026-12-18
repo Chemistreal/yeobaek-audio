@@ -1,8 +1,21 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1797568572418,
+ "updated": 1797572055381,
  "items": [
+  {
+   "id": "b-eccd2f68e7c1",
+   "title": "실천 미니멀리즘 58강100강 (논문급 개정판)",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-eccd2f68e7c1/book.json",
+   "bytes": 241227504,
+   "duration": 40204.536,
+   "chars": 414350,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797572053538,
+   "source": "iphone"
+  },
   {
    "id": "b-a507906d637c",
    "title": "통찰력 모듈 14 마음의 통찰",
