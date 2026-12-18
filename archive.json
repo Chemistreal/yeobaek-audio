@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-db9be07ff0c5",
+   "title": "양자역학",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-db9be07ff0c5/book.json",
+   "bytes": 199804752,
+   "duration": 33300.744,
+   "chars": 346344,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797567981692,
+   "source": "iphone",
+   "commit": "1442956eb4fcdc8b86c26ab0e8fec77ab708075f",
+   "removed": 1797568572417
+  },
+  {
    "id": "b-510ddcbec4ec",
    "title": "통찰력 모듈 13-19",
    "description": "현수 목소리 · 1.5배속",
@@ -832,5 +847,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1797389528714
+ "updated": 1797568572417
 }
