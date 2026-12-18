@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-eccd2f68e7c1",
+   "title": "실천 미니멀리즘 58강100강 (논문급 개정판)",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-eccd2f68e7c1/book.json",
+   "bytes": 241227504,
+   "duration": 40204.536,
+   "chars": 414350,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797572053538,
+   "source": "iphone",
+   "commit": "7df68b511213b2ac24376b5048b558769f0f778a",
+   "removed": 1797575387179
+  },
+  {
    "id": "b-902326f49a65",
    "title": "설명회학 5강부터 17강까지, 다시 쓴 강의와 실습 모범답안",
    "description": "현수 목소리 · 1.5배속",
@@ -862,5 +877,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1797575357112
+ "updated": 1797575387179
 }
