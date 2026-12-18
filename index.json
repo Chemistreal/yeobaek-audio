@@ -1,21 +1,8 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1797574380534,
+ "updated": 1797575357112,
  "items": [
-  {
-   "id": "b-902326f49a65",
-   "title": "설명회학 5강부터 17강까지, 다시 쓴 강의와 실습 모범답안",
-   "description": "현수 목소리 · 1.5배속",
-   "manifest": "books/b-902326f49a65/book.json",
-   "bytes": 156039984,
-   "duration": 26006.616,
-   "chars": 280377,
-   "speed": 1.5,
-   "profile": "high",
-   "published": 1797574378681,
-   "source": "iphone"
-  },
   {
    "id": "b-eccd2f68e7c1",
    "title": "실천 미니멀리즘 58강100강 (논문급 개정판)",
