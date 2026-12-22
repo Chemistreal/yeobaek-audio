@@ -1,8 +1,21 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1797916003497,
+ "updated": 1797921082593,
  "items": [
+  {
+   "id": "b-13a8a6a99086",
+   "title": "아재 해체학. 4강부터 50강까지",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-13a8a6a99086/book.json",
+   "bytes": 260291232,
+   "duration": 43381.824,
+   "chars": 398022,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797921080273,
+   "source": "iphone"
+  },
   {
    "id": "b-a507906d637c",
    "title": "통찰력 모듈 14 마음의 통찰",
