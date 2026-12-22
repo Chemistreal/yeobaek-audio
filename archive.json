@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-13a8a6a99086",
+   "title": "아재 해체학. 4강부터 50강까지",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-13a8a6a99086/book.json",
+   "bytes": 260291232,
+   "duration": 43381.824,
+   "chars": 398022,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797921080273,
+   "source": "iphone",
+   "commit": "1bfcb75ebff86e4ef2620b7622e44bfaf73c6889",
+   "removed": 1797944702826
+  },
+  {
    "id": "b-31eef64831d3",
    "title": "옷을 대하는 사람- 의복 인스펙터 4강에서 80강 (개정판)",
    "description": "현수 목소리 · 1.5배속",
@@ -907,5 +922,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1797944632488
+ "updated": 1797944702826
 }
