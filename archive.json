@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-31eef64831d3",
+   "title": "옷을 대하는 사람- 의복 인스펙터 4강에서 80강 (개정판)",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-31eef64831d3/book.json",
+   "bytes": 273291264,
+   "duration": 45548.496,
+   "chars": 425846,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797925769515,
+   "source": "iphone",
+   "commit": "194b6032a0d648d50da5ea42c87beb7ac6b1a3a9",
+   "removed": 1797944632488
+  },
+  {
    "id": "b-bb187d47811e",
    "title": "MBTI",
    "description": "현수 목소리 · 1.5배속",
@@ -892,5 +907,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1797916003497
+ "updated": 1797944632488
 }
