@@ -1,8 +1,21 @@
 {
  "format": "yeobaek-audio-shelf",
  "version": 1,
- "updated": 1797575387179,
+ "updated": 1797914989420,
  "items": [
+  {
+   "id": "b-bb187d47811e",
+   "title": "MBTI",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-bb187d47811e/book.json",
+   "bytes": 154159920,
+   "duration": 25693.272,
+   "chars": 237593,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797914988460,
+   "source": "iphone"
+  },
   {
    "id": "b-a507906d637c",
    "title": "통찰력 모듈 14 마음의 통찰",
