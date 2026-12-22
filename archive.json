@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-bb187d47811e",
+   "title": "MBTI",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-bb187d47811e/book.json",
+   "bytes": 154159920,
+   "duration": 25693.272,
+   "chars": 237593,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797914988460,
+   "source": "iphone",
+   "commit": "ca51b0f86082557add29741973ab2bdce151b103",
+   "removed": 1797916003497
+  },
+  {
    "id": "b-eccd2f68e7c1",
    "title": "실천 미니멀리즘 58강100강 (논문급 개정판)",
    "description": "현수 목소리 · 1.5배속",
@@ -877,5 +892,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1797575387179
+ "updated": 1797916003497
 }
