@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-6302411b0d5f",
+   "title": "레귬 1강. 비어 있는 찬장 (The Empty Pantry)",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-6302411b0d5f/book.json",
+   "bytes": 15596928,
+   "duration": 2599.44,
+   "chars": 23025,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1798012553103,
+   "source": "iphone",
+   "commit": "775abe6cc95a3a3d79721b421defc7f6f5d99a0e",
+   "removed": 1798013468204
+  },
+  {
    "id": "b-f5e1b8868f64",
    "title": "철학적주제",
    "description": "현수 목소리 · 1.5배속",
@@ -937,5 +952,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1798011809227
+ "updated": 1798013468205
 }
