@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-f5e1b8868f64",
+   "title": "철학적주제",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-f5e1b8868f64/book.json",
+   "bytes": 391751568,
+   "duration": 65291.88,
+   "chars": 637156,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1797944939760,
+   "source": "iphone",
+   "commit": "aa7dce0c419d03b1547ce241afb4271390711612",
+   "removed": 1798011809227
+  },
+  {
    "id": "b-13a8a6a99086",
    "title": "아재 해체학. 4강부터 50강까지",
    "description": "현수 목소리 · 1.5배속",
@@ -922,5 +937,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1797944702826
+ "updated": 1798011809227
 }
