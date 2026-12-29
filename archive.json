@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-6055481769c2",
+   "title": "실천 미니멀리즘",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-6055481769c2/book.json",
+   "bytes": 218120400,
+   "duration": 36353.352,
+   "chars": 379911,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1798531267207,
+   "source": "iphone",
+   "commit": "88105571678afd1baa1623ca7ebb6d80dfdba9be",
+   "removed": 1798535011495
+  },
+  {
    "id": "b-9d1c7728811f",
    "title": "통찰력 강의",
    "description": "현수 목소리 · 1.5배속",
@@ -982,5 +997,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1798534770029
+ "updated": 1798535011495
 }
