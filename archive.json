@@ -3,6 +3,21 @@
  "version": 1,
  "items": [
   {
+   "id": "b-9d1c7728811f",
+   "title": "통찰력 강의",
+   "description": "현수 목소리 · 1.5배속",
+   "manifest": "books/b-9d1c7728811f/book.json",
+   "bytes": 207950112,
+   "duration": 34658.304,
+   "chars": 349416,
+   "speed": 1.5,
+   "profile": "high",
+   "published": 1798530729919,
+   "source": "iphone",
+   "commit": "b4183d6dddb2f562fe389d2ffc1655dd76bc25d2",
+   "removed": 1798534770028
+  },
+  {
    "id": "b-040fc0f46805",
    "title": "위기",
    "description": "현수 목소리 · 1.5배속",
@@ -967,5 +982,5 @@
    "commit": "27ca3aa024f9ff45201dd675c22db0d527a48875"
   }
  ],
- "updated": 1798211578869
+ "updated": 1798534770029
 }
